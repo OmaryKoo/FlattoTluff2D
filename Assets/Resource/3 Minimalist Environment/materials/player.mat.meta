@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 98bd27bd848dcf04190fd2282ca642eb
+timeCreated: 1484084903
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 80412
+  packageName: Minimalist Environments
+  packageVersion: 1.0
+  assetPath: Assets/3 Minimalist Environment/materials/player.mat
+  uploadId: 159576

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9c2ce922878551245b6921b09a733ae2
+timeCreated: 1476032222
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 73416
+  packageName: Loading Circle/Bar Pro
+  packageVersion: 1.0
+  assetPath: Assets/LoadingBars/prefabs/loadingBar20.prefab
+  uploadId: 141045

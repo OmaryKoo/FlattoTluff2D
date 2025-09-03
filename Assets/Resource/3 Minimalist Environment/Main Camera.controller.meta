@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5b90291446dafc74aa08165bf9516f13
+timeCreated: 1484085104
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 80412
+  packageName: Minimalist Environments
+  packageVersion: 1.0
+  assetPath: Assets/3 Minimalist Environment/Main Camera.controller
+  uploadId: 159576

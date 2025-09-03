@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8b845d87a6bad00459b01b141e719e69
+timeCreated: 1474652822
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 73416
+  packageName: Loading Circle/Bar Pro
+  packageVersion: 1.0
+  assetPath: Assets/LoadingBars/textures/loadingBar3/loadingBar3Animation.anim
+  uploadId: 141045

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e32e63c684f70f646846e15e0152129d
+timeCreated: 1535031631
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 126890
+  packageName: Snow Particles
+  packageVersion: 1.0
+  assetPath: Assets/Snow Particles/Materials/Snow Particle - Mobile.mat
+  uploadId: 263201

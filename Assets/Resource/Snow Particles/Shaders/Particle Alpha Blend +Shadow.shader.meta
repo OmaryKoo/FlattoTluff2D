@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 727338301fef7e8469e6ac2b62c5a329
+timeCreated: 1535116942
+licenseType: Store
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 126890
+  packageName: Snow Particles
+  packageVersion: 1.0
+  assetPath: Assets/Snow Particles/Shaders/Particle Alpha Blend +Shadow.shader
+  uploadId: 263201

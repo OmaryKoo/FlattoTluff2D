@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0d9ae79862e231a409be3cafbf31351b
+timeCreated: 1476027275
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 73416
+  packageName: Loading Circle/Bar Pro
+  packageVersion: 1.0
+  assetPath: Assets/LoadingBars/textures/loadingBar12/loadingBar12.controller
+  uploadId: 141045

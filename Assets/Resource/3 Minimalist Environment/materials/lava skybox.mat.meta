@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b10bb8941a7cf854f86f6e702181c825
+timeCreated: 1484091623
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 80412
+  packageName: Minimalist Environments
+  packageVersion: 1.0
+  assetPath: Assets/3 Minimalist Environment/materials/lava skybox.mat
+  uploadId: 159576

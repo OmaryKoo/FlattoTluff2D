@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: c28a9c7d2a04bc44cb4ac089d33a2591
+timeCreated: 1476026065
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 73416
+  packageName: Loading Circle/Bar Pro
+  packageVersion: 1.0
+  assetPath: Assets/LoadingBars/scripts/animationSpeed.cs
+  uploadId: 141045

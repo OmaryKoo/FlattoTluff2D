@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 99038061b568306479d8975921b9e722
+timeCreated: 1535030745
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 126890
+  packageName: Snow Particles
+  packageVersion: 1.0
+  assetPath: Assets/Snow Particles/Materials/Snow Particle - Desktop.mat
+  uploadId: 263201
